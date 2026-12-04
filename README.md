@@ -6,13 +6,13 @@
 
 # NetBox: ReadyStack build kit
 
-The offline build kit for the Docker image `readystack/netbox:v4.7.4-CE-ubuntu24.04-r7`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
+The offline build kit for the Docker image `readystack/netbox:v4.7.4-CE-ubuntu24.04-r8`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
 
-- Release: [v4.7.4-CE-ubuntu24.04-r7](https://github.com/readystack-dev/netbox/releases/tag/v4.7.4-CE-ubuntu24.04-r7)
-- Image: [`docker.io/readystack/netbox:v4.7.4-CE-ubuntu24.04-r7`](https://hub.docker.com/r/readystack/netbox/tags), manifest digest `sha256:18c8d8e64f57be576beb01d746c7ad09cca97fb4f3e4523cf40ea9ecf0cc49b3`
+- Release: [v4.7.4-CE-ubuntu24.04-r8](https://github.com/readystack-dev/netbox/releases/tag/v4.7.4-CE-ubuntu24.04-r8)
+- Image: [`docker.io/readystack/netbox:v4.7.4-CE-ubuntu24.04-r8`](https://hub.docker.com/r/readystack/netbox/tags), manifest digest `sha256:45fb610c5188b9f57cd4af3d3844eddd8a56bda749197c52e8cf7b8b722d2acf`
 - Product page: https://readystack.dev/products/netbox
 - Source and build recipe: https://readystack.dev/products/netbox/recipe
-- Build trail: https://readystack.dev/products/netbox/trail/v4.7.4-CE-ubuntu24.04-r7
+- Build trail: https://readystack.dev/products/netbox/trail/v4.7.4-CE-ubuntu24.04-r8
 - Defects: this repository's Issues (defects recorded from 25 November 2026 on) and https://readystack.dev/defects.html?product=netbox
 
 ## The image
@@ -31,12 +31,12 @@ From the upstream project's own description: https://github.com/netbox-community
 
 ## This release
 
-- Docker Scout policy grade at release: **A** (94%), graded 2026-12-02 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
+- Docker Scout policy grade at release: **A** (94%), graded 2026-12-04 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
   - Docker Scout counts 48 packages with copyleft licences (GPL, LGPL, MPL), 44 of them operating-system packages (it counts only packages whose licence it can read; the SBOM lists every component).
 - Signed with ReadyStack's release key (fingerprint `04daa92344a52dbc`): https://readystack.dev/keys/cosign.pub.
 - Runs as a non-root user (`netbox`).
 - Attestations on the image: an SPDX SBOM and SLSA provenance v1.
-- Rebuilt from this kit with network egress blocked on 2026-12-02; the rebuilt image digest is the published one.
+- Rebuilt from this kit with network egress blocked on 2026-12-04; the rebuilt image digest is the published one.
 - Base: Ubuntu 24.04.
 
 The current grade, measured again every day, is on https://readystack.dev/products/netbox.
@@ -45,7 +45,7 @@ NetBox is distributed under its upstream licence (Apache-2.0); the kit contains 
 
 ## Download
 
-From the [v4.7.4-CE-ubuntu24.04-r7 release](https://github.com/readystack-dev/netbox/releases/tag/v4.7.4-CE-ubuntu24.04-r7): `ReadyStack-netbox-v4.7.4-CE-ubuntu24.04-r7.tar.gz` (674.3 MB), SHA-256 `aedbef4f8278459039ae71c08a6fd9466190b6496a298b87cd225d4633b1d866`.
+From the [v4.7.4-CE-ubuntu24.04-r8 release](https://github.com/readystack-dev/netbox/releases/tag/v4.7.4-CE-ubuntu24.04-r8): `ReadyStack-netbox-v4.7.4-CE-ubuntu24.04-r8.tar.gz` (676.0 MB), SHA-256 `d0bc2de24d033bc60a1d71d69d3cc04558e74d789e86aa3d4770bb9c7e3adc53`.
 
 ```sh
 sha256sum --check --ignore-missing SHA256SUMS
@@ -57,18 +57,18 @@ The rebuild statement is signed with the ReadyStack release key. Check the signa
 
 ```sh
 cosign verify-blob --key https://readystack.dev/keys/cosign.pub \
-  --bundle ReadyStack-netbox-v4.7.4-CE-ubuntu24.04-r7.rebuild.json.sigstore ReadyStack-netbox-v4.7.4-CE-ubuntu24.04-r7.rebuild.json
+  --bundle ReadyStack-netbox-v4.7.4-CE-ubuntu24.04-r8.rebuild.json.sigstore ReadyStack-netbox-v4.7.4-CE-ubuntu24.04-r8.rebuild.json
 ```
 
 Unpack with `-p` so file modes are kept, then follow the kit's own README.md and docs/REBUILD.md:
 
 ```sh
-tar -xpzf ReadyStack-netbox-v4.7.4-CE-ubuntu24.04-r7.tar.gz
-cd v4.7.4-CE-ubuntu24.04-r7
+tar -xpzf ReadyStack-netbox-v4.7.4-CE-ubuntu24.04-r8.tar.gz
+cd v4.7.4-CE-ubuntu24.04-r8
 less README.md docs/REBUILD.md
 ```
 
-The build trail (`ReadyStack-netbox-v4.7.4-CE-ubuntu24.04-r7.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
+The build trail (`ReadyStack-netbox-v4.7.4-CE-ubuntu24.04-r8.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
 
 ## This repository
 

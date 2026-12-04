@@ -1,6 +1,6 @@
-image_manifest_digest=sha256:18c8d8e64f57be576beb01d746c7ad09cca97fb4f3e4523cf40ea9ecf0cc49b3
-config_digest=sha256:ae79bbe7503a3d814f792202f6be996d6e2fdce3dc35d56c46d33c188f7b07c7
-tag=readystack/netbox:v4.7.4-CE-ubuntu24.04-r7
+image_manifest_digest=sha256:45fb610c5188b9f57cd4af3d3844eddd8a56bda749197c52e8cf7b8b722d2acf
+config_digest=sha256:73df76fafcc25b53274f77d712ab16b578fef3d9d6b62321930d81658bc7caeb
+tag=readystack/netbox:v4.7.4-CE-ubuntu24.04-r8
 probe_port=8080
 probe_path=/login/
 probe_timeout=1200
