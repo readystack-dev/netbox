@@ -21,16 +21,16 @@
     "context": ".",
     "dockerfile": "Dockerfile.offline.pinned",
     "mtime_policy": "clamp",
-    "source_date_epoch": 1796335259,
-    "tree_hash": "sha256:aedb28aae6d3445c253229dc92d5d42a3dd78d1fa9eb929951f0f31dd0091802"
+    "source_date_epoch": 1796754291,
+    "tree_hash": "sha256:b569580a9a4846231f1b2a655a50103d9f512c06b268f3d4e4530760a2406249"
   },
   "probe": {
     "skip": "this image needs db, redis (not part of this archive); boot it with your own services as the admin handbook describes"
   },
   "schema": "readystack-rebuild-bundle/v0.1",
   "subject": {
-    "config_digest": "sha256:73df76fafcc25b53274f77d712ab16b578fef3d9d6b62321930d81658bc7caeb",
-    "image_manifest_digest": "sha256:45fb610c5188b9f57cd4af3d3844eddd8a56bda749197c52e8cf7b8b722d2acf",
-    "name": "docker.io/readystack/netbox:v4.7.4-CE-ubuntu24.04-r8"
+    "config_digest": "sha256:1bca67192f24a747b7cdae25d14fd0e767eb82fafe5d8cc80a2b2a055ef48d5f",
+    "image_manifest_digest": "sha256:411808153b73a2d966f6c5d24d75417bb9eff83d475f1d9476524b7b1705d066",
+    "name": "docker.io/readystack/netbox:v4.7.4-CE-ubuntu24.04-r9"
   }
 }

@@ -2437,7 +2437,7 @@ vendored/chisel/debs/libc6_2.39-0ubuntu8.12.deb
 vendored/chisel/debs/libcom-err2_1.47.0-2.4~exp1ubuntu4.1.deb
 vendored/chisel/debs/libcrypt1_1:4.4.36-4build1.deb
 vendored/chisel/debs/libdb5.3t64_5.3.28+dfsg2-7.deb
-vendored/chisel/debs/libexpat1_2.6.1-2ubuntu0.8.deb
+vendored/chisel/debs/libexpat1_2.6.1-2ubuntu0.9.deb
 vendored/chisel/debs/libffi8_3.4.6-1build1.deb
 vendored/chisel/debs/libgcc-s1_14.2.0-4ubuntu2~24.04.1.deb
 vendored/chisel/debs/libgmp10_2:6.3.0+dfsg-2ubuntu6.1.deb
@@ -2455,7 +2455,7 @@ vendored/chisel/debs/libncursesw6_6.4+20240113-1ubuntu2.2.deb
 vendored/chisel/debs/libnettle8t64_3.9.1-2.2build1.1.deb
 vendored/chisel/debs/libp11-kit0_0.25.3-4ubuntu2.2.deb
 vendored/chisel/debs/libpcre2-8-0_10.42-4ubuntu2.2.deb
-vendored/chisel/debs/libpq5_16.15-0ubuntu0.24.04.1.deb
+vendored/chisel/debs/libpq5_16.16-0ubuntu0.24.04.1.deb
 vendored/chisel/debs/libreadline8t64_8.2-4build1.deb
 vendored/chisel/debs/libsasl2-2_2.1.28+dfsg1-5ubuntu3.2.deb
 vendored/chisel/debs/libsasl2-modules-db_2.1.28+dfsg1-5ubuntu3.2.deb
@@ -2467,7 +2467,7 @@ vendored/chisel/debs/libtasn1-6_4.19.0-3ubuntu0.24.04.2.deb
 vendored/chisel/debs/libtinfo6_6.4+20240113-1ubuntu2.2.deb
 vendored/chisel/debs/libunistring5_1.1-2build1.1.deb
 vendored/chisel/debs/libuuid1_2.39.3-9ubuntu6.7.deb
-vendored/chisel/debs/libzstd1_1.5.5+dfsg2-2build1.1.deb
+vendored/chisel/debs/libzstd1_1.5.5+dfsg2-2ubuntu0.1.deb
 vendored/chisel/debs/netbase_6.4.deb
 vendored/chisel/debs/openssl_3.0.13-0ubuntu3.18.deb
 vendored/chisel/debs/readline-common_8.2-4build1.deb
@@ -2511,8 +2511,8 @@ vendored/netbox-src/python/debs/libcrypt-dev_1%3a4.4.36-4build1_amd64.deb
 vendored/netbox-src/python/debs/libctf-nobfd0_2.42-4ubuntu2.11_amd64.deb
 vendored/netbox-src/python/debs/libctf0_2.42-4ubuntu2.11_amd64.deb
 vendored/netbox-src/python/debs/libdpkg-perl_1.22.6ubuntu6.6_all.deb
-vendored/netbox-src/python/debs/libexpat1-dev_2.6.1-2ubuntu0.8_amd64.deb
-vendored/netbox-src/python/debs/libexpat1_2.6.1-2ubuntu0.8_amd64.deb
+vendored/netbox-src/python/debs/libexpat1-dev_2.6.1-2ubuntu0.9_amd64.deb
+vendored/netbox-src/python/debs/libexpat1_2.6.1-2ubuntu0.9_amd64.deb
 vendored/netbox-src/python/debs/libffi-dev_3.4.6-1build1_amd64.deb
 vendored/netbox-src/python/debs/libgcc-13-dev_13.3.0-6ubuntu2~24.04.1_amd64.deb
 vendored/netbox-src/python/debs/libgdbm-compat4t64_1.23-5.1build1_amd64.deb
@@ -2545,8 +2545,9 @@ vendored/netbox-src/python/debs/libstdc++-13-dev_13.3.0-6ubuntu2~24.04.1_amd64.d
 vendored/netbox-src/python/debs/libtsan2_14.2.0-4ubuntu2~24.04.1_amd64.deb
 vendored/netbox-src/python/debs/libubsan1_14.2.0-4ubuntu2~24.04.1_amd64.deb
 vendored/netbox-src/python/debs/libuuid1_2.39.3-9ubuntu6.7_amd64.deb
-vendored/netbox-src/python/debs/libzstd-dev_1.5.5+dfsg2-2build1.1_amd64.deb
-vendored/netbox-src/python/debs/linux-libc-dev_6.8.0-151.151_amd64.deb
+vendored/netbox-src/python/debs/libzstd-dev_1.5.5+dfsg2-2ubuntu0.1_amd64.deb
+vendored/netbox-src/python/debs/libzstd1_1.5.5+dfsg2-2ubuntu0.1_amd64.deb
+vendored/netbox-src/python/debs/linux-libc-dev_6.8.0-155.155_amd64.deb
 vendored/netbox-src/python/debs/lto-disabled-list_47_all.deb
 vendored/netbox-src/python/debs/make_4.3-4.1build2_amd64.deb
 vendored/netbox-src/python/debs/mount_2.39.3-9ubuntu6.7_amd64.deb
