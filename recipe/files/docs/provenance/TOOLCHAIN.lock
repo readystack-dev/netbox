@@ -1,6 +1,6 @@
 {
   "build_method": "source-rebuild-python",
-  "chain_id": 1498,
+  "chain_id": 1584,
   "dep_bumps": [],
   "expected_residuals": [],
   "images": [
@@ -47,9 +47,9 @@
     "python_version": "3.12",
     "ref": "v4.7.4",
     "repo": "https://github.com/netbox-community/netbox",
-    "source_date_epoch": 1796754291,
+    "source_date_epoch": 1796972595,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release v4.7.4-CE-ubuntu24.04-r9 was cut (2026-12-08T18:24:51Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 9b9844bdbc22, dated 2026-10-27T15:35:37Z (source.commit_epoch)."
+    "source_date_epoch_provenance": "the time release v4.7.4-CE-ubuntu24.04-r10 was cut (2026-12-11T07:03:15Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 9b9844bdbc22, dated 2026-10-27T15:35:37Z (source.commit_epoch)."
   },
   "version": "v4.7.4"
 }

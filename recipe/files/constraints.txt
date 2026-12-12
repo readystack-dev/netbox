@@ -14,3 +14,4 @@ Pillow>=13.0.0,<14
 djangorestframework>=3.18.2,<3.19
 # Serves /static/ inside the image (readystack_wsgi.py): NetBox serves no static files with DEBUG off. MIT.
 whitenoise==6.12.0
+django>=6.1.4,<7   # GHSA-c7wh-8726-4mmj, GHSA-fh3p-824r-m74q: django 6.1.2 -> 6.1.4
