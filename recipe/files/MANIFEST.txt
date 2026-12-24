@@ -2432,8 +2432,8 @@ vendored/chisel/debs/gcc-14-base_14.2.0-4ubuntu2~24.04.2.deb
 vendored/chisel/debs/grep_3.11-4build1.deb
 vendored/chisel/debs/libacl1_2.3.2-1build1.1.deb
 vendored/chisel/debs/libbz2-1.0_1.0.8-5.1ubuntu0.1.deb
-vendored/chisel/debs/libc-bin_2.39-0ubuntu8.13.deb
-vendored/chisel/debs/libc6_2.39-0ubuntu8.13.deb
+vendored/chisel/debs/libc-bin_2.39-0ubuntu8.14.deb
+vendored/chisel/debs/libc6_2.39-0ubuntu8.14.deb
 vendored/chisel/debs/libcom-err2_1.47.0-2.4~exp1ubuntu4.1.deb
 vendored/chisel/debs/libcrypt1_1:4.4.36-4build1.deb
 vendored/chisel/debs/libdb5.3t64_5.3.28+dfsg2-7.deb
@@ -2503,8 +2503,10 @@ vendored/netbox-src/python/debs/libasan8_14.2.0-4ubuntu2~24.04.2_amd64.deb
 vendored/netbox-src/python/debs/libatomic1_14.2.0-4ubuntu2~24.04.2_amd64.deb
 vendored/netbox-src/python/debs/libbinutils_2.42-4ubuntu2.12_amd64.deb
 vendored/netbox-src/python/debs/libbz2-dev_1.0.8-5.1ubuntu0.1_amd64.deb
-vendored/netbox-src/python/debs/libc-dev-bin_2.39-0ubuntu8.13_amd64.deb
-vendored/netbox-src/python/debs/libc6-dev_2.39-0ubuntu8.13_amd64.deb
+vendored/netbox-src/python/debs/libc-bin_2.39-0ubuntu8.14_amd64.deb
+vendored/netbox-src/python/debs/libc-dev-bin_2.39-0ubuntu8.14_amd64.deb
+vendored/netbox-src/python/debs/libc6-dev_2.39-0ubuntu8.14_amd64.deb
+vendored/netbox-src/python/debs/libc6_2.39-0ubuntu8.14_amd64.deb
 vendored/netbox-src/python/debs/libcc1-0_14.2.0-4ubuntu2~24.04.2_amd64.deb
 vendored/netbox-src/python/debs/libcrypt-dev_1%3a4.4.36-4build1_amd64.deb
 vendored/netbox-src/python/debs/libctf-nobfd0_2.42-4ubuntu2.12_amd64.deb
@@ -2541,7 +2543,7 @@ vendored/netbox-src/python/debs/libstdc++-13-dev_13.3.0-6ubuntu2~24.04.2_amd64.d
 vendored/netbox-src/python/debs/libtsan2_14.2.0-4ubuntu2~24.04.2_amd64.deb
 vendored/netbox-src/python/debs/libubsan1_14.2.0-4ubuntu2~24.04.2_amd64.deb
 vendored/netbox-src/python/debs/libzstd-dev_1.5.5+dfsg2-2ubuntu0.1_amd64.deb
-vendored/netbox-src/python/debs/linux-libc-dev_6.8.0-155.155_amd64.deb
+vendored/netbox-src/python/debs/linux-libc-dev_6.8.0-163.163_amd64.deb
 vendored/netbox-src/python/debs/lto-disabled-list_47_all.deb
 vendored/netbox-src/python/debs/make_4.3-4.1build2_amd64.deb
 vendored/netbox-src/python/debs/patch_2.7.6-7ubuntu0.24.04.2_amd64.deb
