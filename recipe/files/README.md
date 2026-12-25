@@ -1,6 +1,6 @@
-# Build kit for `readystack/netbox:v4.7.4-CE-ubuntu24.04-r12`
+# Build kit for `readystack/netbox:v4.7.4-CE-ubuntu24.04-r13`
 
-This archive rebuilds the linux/amd64 image `readystack/netbox:v4.7.4-CE-ubuntu24.04-r12` from its own contents, with the network off, and checks the result against the image digest ReadyStack published, `sha256:d5fbe1f8d2fbf55ba6720122f2c2115239d43af6363c9ebad6bc5f6809820ad0` (also in `TARGET_DIGEST.txt`). It holds everything the build needs, not the image itself.
+This archive rebuilds the linux/amd64 image `readystack/netbox:v4.7.4-CE-ubuntu24.04-r13` from its own contents, with the network off, and checks the result against the image digest ReadyStack published, `sha256:c575cb192fe67740f165c041c8dd70d3ad9f2d0f57b0ca09a52bd675216af352` (also in `TARGET_DIGEST.txt`). It holds everything the build needs, not the image itself.
 
 Every release of this kit, its recipe and its defect issues are published at https://github.com/readystack-dev/netbox; the product page is https://readystack.dev/products/netbox.
 
@@ -9,8 +9,8 @@ Every release of this kit, its recipe and its defect issues are published at htt
 You need linux/amd64 Docker with `buildx` 0.30 or later, `jq` and `tar` (docs/REBUILD.md lists the rest, if any, and the hardware ReadyStack used).
 
 ```
-tar -xpzf ReadyStack-netbox-v4.7.4-CE-ubuntu24.04-r12.tar.gz    # -p keeps each file's mode
-cd v4.7.4-CE-ubuntu24.04-r12
+tar -xpzf ReadyStack-netbox-v4.7.4-CE-ubuntu24.04-r13.tar.gz    # -p keeps each file's mode
+cd v4.7.4-CE-ubuntu24.04-r13
 ./BUILD_OFFLINE.sh            # builds with the network off, from this archive alone
 ./VERIFY_OFFLINE.sh           # compares the rebuilt digest with the published one, then checks the image
 ```
@@ -25,8 +25,8 @@ ReadyStack signs this archive's `rebuild.json` with its release key once the fin
 
 ```
 curl -fsSLo ../cosign.pub https://readystack.dev/keys/cosign.pub
-curl -fsSLo ../ReadyStack-netbox-v4.7.4-CE-ubuntu24.04-r12.rebuild.json.sigstore https://readystack.dev/api/kit/netbox/v4.7.4-CE-ubuntu24.04-r12/files/ReadyStack-netbox-v4.7.4-CE-ubuntu24.04-r12.rebuild.json.sigstore
-python3 docs/rebuild-bundle/rebuild_bundle.py validate . --key ../cosign.pub --signature ../ReadyStack-netbox-v4.7.4-CE-ubuntu24.04-r12.rebuild.json.sigstore
+curl -fsSLo ../ReadyStack-netbox-v4.7.4-CE-ubuntu24.04-r13.rebuild.json.sigstore https://readystack.dev/api/kit/netbox/v4.7.4-CE-ubuntu24.04-r13/files/ReadyStack-netbox-v4.7.4-CE-ubuntu24.04-r13.rebuild.json.sigstore
+python3 docs/rebuild-bundle/rebuild_bundle.py validate . --key ../cosign.pub --signature ../ReadyStack-netbox-v4.7.4-CE-ubuntu24.04-r13.rebuild.json.sigstore
 ```
 
 `validate` needs Python 3 and cosign. Without building anything it checks the signature over `rebuild.json`, every file's checksum, the tree hash over every file's path, mode and content, each base image layout's digest and the builder archive. `verify`, with the same arguments, also rebuilds with the builder's network egress blocked and exits 0 only when the rebuilt digest is the published one (docs/REBUILD.md).
